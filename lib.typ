@@ -1,6 +1,6 @@
 #import "@preview/codelst:2.0.2": *
-#import "@preview/hydra:0.6.1": hydra
-#import "@preview/glossarium:0.5.6": make-glossary, register-glossary, print-glossary, gls, glspl
+#import "@preview/hydra:0.6.2": hydra
+#import "@preview/glossarium:0.5.10": make-glossary, register-glossary, print-glossary, gls, glspl
 #import "locale.typ": TABLE_OF_CONTENTS, APPENDIX, REFERENCES, PREFACE, GENDER_STATEMENT
 #import "titlepage.typ": *
 #import "confidentiality-statement.typ": *
@@ -10,7 +10,7 @@
 // Workaround for the lack of an `std` scope.
 #let std-bibliography = bibliography
 
-#let fuh(
+#let clean-fuh(
   title: none,
   authors: (:),
   language: none,
